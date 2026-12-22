@@ -1,4 +1,4 @@
-![Ikramul Hoque](./assets/github-banner.png)
+(![Ikramul Hoque](./assets/github-banner.png))
 
 # Hi, I'm Ikramul Hoque 👋
 
