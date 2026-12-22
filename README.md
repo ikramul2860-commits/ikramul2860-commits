@@ -1,5 +1,4 @@
-(![Ikramul Hoque](./assets/github-banner.png))
-
+![Ikramul Hoque](./github-banner.png)
 # Hi, I'm Ikramul Hoque 👋
 
 ### B.Tech CSE Core | Aspiring AI/ML Engineer | Software Developer
